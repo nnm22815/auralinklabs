@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartHub AI Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-a"></div>
+  <div class="bg-glow glow-b"></div>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand-wrap">
+        <div class="brand">SmartHub<span class="dot"></span>AI</div>
+        <div class="brand-sub">Store administration</div>
+      </div>
+
+      <nav class="side-nav">
+        <a class="active" href="#overview">Overview</a>
+        <a href="#orders">Orders</a>
+        <a href="#products">Products</a>
+        <a href="#suppliers">Suppliers</a>
+        <a href="#marketing">Marketing</a>
+        <a href="#customers">Customers</a>
+        <a href="#settings">Settings</a>
+      </nav>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-label">Store health</div>
+        <div class="health-row"><span>Fulfillment</span><strong id="health-score">96%</strong></div>
+        <div class="health-bar"><span id="health-bar-fill" style="width:96%"></span></div>
+        <div class="health-meta">Auto-routed orders, low stock alerts, and store automation active.</div>
+      </div>
+
+      <div class="sidebar-card accent">
+        <div class="sidebar-card-label">Quick actions</div>
+        <button class="action-btn" id="btn-new-product">Add product</button>
+        <button class="action-btn" id="btn-import">Import data</button>
+        <button class="action-btn" id="btn-export">Export data</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Smart home dropshipping control</div>
+          <h1>Run your store with clarity, speed, and control.</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="pill" id="live-pill">Live mode</div>
+          <div class="pill" id="sync-pill">Saved locally</div>
+          <button class="primary-btn" id="btn-refresh">Refresh stats</button>
+        </div>
+      </header>
+
+      <section id="overview" class="section-grid metrics-grid">
+        <article class="metric-card">
+          <div class="metric-label">Revenue today</div>
+          <div class="metric-value" id="metric-revenue">€8,420</div>
+          <div class="metric-foot up" id="metric-revenue-change">+18.4% vs yesterday</div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">Orders pending</div>
+          <div class="metric-value" id="metric-pending">42</div>
+          <div class="metric-foot" id="metric-pending-note">11 awaiting supplier confirmation</div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">Conversion rate</div>
+          <div class="metric-value" id="metric-conv">4.8%</div>
+          <div class="metric-foot up" id="metric-conv-change">+0.6% this week</div>
+        </article>
+        <article class="metric-card">
+          <div class="metric-label">ROAS</div>
+          <div class="metric-value" id="metric-roas">3.9x</div>
+          <div class="metric-foot up" id="metric-roas-note">Meta and TikTok combined</div>
+        </article>
+      </section>
+
+      <section class="section-grid hero-grid">
+        <article class="panel chart-panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Analytics</div>
+              <h2>Sales and funnel performance</h2>
+            </div>
+            <div class="panel-actions">
+              <span class="mini-pill active" data-range="7">7d</span>
+              <span class="mini-pill" data-range="30">30d</span>
+              <span class="mini-pill" data-range="90">90d</span>
+            </div>
+          </div>
+
+          <div class="chart-wrap" id="chart-wrap"></div>
+
+          <div class="chart-foot">
+            <div><strong id="weekly-revenue">€52.1k</strong><span>Weekly revenue</span></div>
+            <div><strong id="sessions">1,240</strong><span>Sessions</span></div>
+            <div><strong id="mobile-share">68%</strong><span>Mobile traffic</span></div>
+          </div>
+        </article>
+
+        <article class="panel right-stack">
+          <div class="info-card">
+            <div class="panel-kicker">Store control</div>
+            <h3>Inventory, offers, and featured products</h3>
+            <p>Manage the products shown on the storefront, adjust stock levels, set best sellers, and control which items get highlighted on the homepage.</p>
+            <div class="tag-row">
+              <span>Best seller</span><span>Featured</span><span>Low stock</span>
+            </div>
+          </div>
+          <div class="info-card dark">
+            <div class="panel-kicker">Automation</div>
+            <h3>Rules that keep the store moving</h3>
+            <p>Automatic status changes, low-stock warnings, return tracking, and supplier priority are all handled from this panel.</p>
+            <div class="tag-row">
+              <span>Auto-status</span><span>Alerts</span><span>Priority routing</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="orders" class="section-grid two-col">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Orders</div>
+              <h2>Fulfillment queue</h2>
+            </div>
+            <div class="panel-actions">
+              <input class="search" id="order-search" type="search" placeholder="Search orders..." />
+              <button class="ghost-btn" id="btn-clear-orders">Clear filter</button>
+            </div>
+          </div>
+          <div class="table" id="orders-table"></div>
+        </article>
+
+        <article class="panel" id="products">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Products</div>
+              <h2>Catalog manager</h2>
+            </div>
+            <div class="panel-actions">
+              <input class="search" id="product-search" type="search" placeholder="Search products..." />
+              <button class="ghost-btn" id="btn-add-product">New product</button>
+            </div>
+          </div>
+
+          <div class="filters" id="category-filters">
+            <button class="filter-chip active" data-cat="all">All</button>
+            <button class="filter-chip" data-cat="lighting">Lighting</button>
+            <button class="filter-chip" data-cat="security">Security</button>
+            <button class="filter-chip" data-cat="automation">Automation</button>
+            <button class="filter-chip" data-cat="ai">AI</button>
+          </div>
+
+          <div class="catalog-list" id="products-list"></div>
+        </article>
+      </section>
+
+      <section id="suppliers" class="section-grid two-col">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Suppliers</div>
+              <h2>Routing and sourcing</h2>
+            </div>
+            <button class="ghost-btn" id="btn-sync-suppliers">Sync now</button>
+          </div>
+          <div class="supplier-grid" id="supplier-grid"></div>
+        </article>
+
+        <article class="panel" id="marketing">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Marketing</div>
+              <h2>Campaign controls</h2>
+            </div>
+            <button class="ghost-btn" id="btn-add-campaign">New campaign</button>
+          </div>
+          <div class="campaigns" id="campaigns-list"></div>
+        </article>
+      </section>
+
+      <section id="customers" class="section-grid two-col">
+        <article class="panel">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Customers</div>
+              <h2>Support and retention</h2>
+            </div>
+            <button class="ghost-btn" id="btn-send-winback">Send win-back</button>
+          </div>
+          <div class="support-stack" id="support-stack"></div>
+        </article>
+
+        <article class="panel" id="settings">
+          <div class="panel-head">
+            <div>
+              <div class="panel-kicker">Store settings</div>
+              <h2>Important controls</h2>
+            </div>
+            <button class="ghost-btn" id="btn-save-settings">Save settings</button>
+          </div>
+          <div class="settings-grid">
+            <label class="setting-card">
+              <span>Checkout</span>
+              <select id="setting-checkout"></select>
+            </label>
+            <label class="setting-card">
+              <span>Shipping</span>
+              <select id="setting-shipping"></select>
+            </label>
+            <label class="setting-card">
+              <span>Return policy</span>
+              <select id="setting-returns"></select>
+            </label>
+            <label class="setting-card">
+              <span>Email</span>
+              <select id="setting-email"></select>
+            </label>
+            <label class="setting-card">
+              <span>Currency</span>
+              <select id="setting-currency"></select>
+            </label>
+            <label class="setting-card">
+              <span>Theme</span>
+              <select id="setting-theme"></select>
+            </label>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog" class="modal-card" id="modal-form">
+      <div class="modal-head">
+        <div>
+          <div class="panel-kicker" id="modal-kicker">Edit item</div>
+          <h2 id="modal-title">Modal</h2>
+        </div>
+        <button class="close-btn" value="cancel" aria-label="Close">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-actions">
+        <button class="ghost-btn" value="cancel">Cancel</button>
+        <button class="primary-btn" id="modal-save" value="default">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast"></div>
+  <script src="admin.js"></script>
+</body>
+</html>

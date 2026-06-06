@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartHub AI | Smart Home & AI Gadgets</title>
+  <meta name="description" content="Premium smart home and AI gadgets for modern living. Discover curated products for automation, lighting, security, and convenience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-texture"></div>
+  <div class="bg-glow bg-glow-a"></div>
+  <div class="bg-glow bg-glow-b"></div>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>Free delivery over €50</span>
+      <span>30-day returns</span>
+      <span>Secure checkout</span>
+      <span>Fast support</span>
+    </div>
+  </div>
+
+  <header class="header" id="nav">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        SmartHub<span class="brand-dot"></span>AI
+      </a>
+
+      <nav class="nav-links">
+        <a href="#featured">Featured</a>
+        <a href="#collections">Collections</a>
+        <a href="#benefits">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-toggle-btn" type="button">Search</button>
+        <button class="cart-btn" id="cart-toggle-btn" type="button">
+          Cart <span id="cart-count" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-panel hero-copy">
+          <div class="eyebrow">
+            <span class="pulse"></span>
+            Best sellers for modern homes
+          </div>
+
+          <h1>Upgrade your home with smart devices that actually feel premium.</h1>
+
+          <p>
+            Discover smart home and AI gadgets designed to simplify daily life, improve comfort, and bring a cleaner, more connected feel to every room.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-dark" href="#featured">Shop best sellers</a>
+            <a class="btn btn-light" href="#collections">Browse collections</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-card">
+              <strong>4.9/5</strong>
+              <span>Customer rating</span>
+            </div>
+            <div class="trust-card">
+              <strong>7–15</strong>
+              <span>Shipping days</span>
+            </div>
+            <div class="trust-card">
+              <strong>24/7</strong>
+              <span>Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel hero-visual">
+          <div class="hero-featured">
+            <span class="feature-label">Flagship pick</span>
+            <div class="feature-art">📷</div>
+            <div class="feature-meta">
+              <h2>AI Security Camera</h2>
+              <p>Motion alerts, night vision, live view, and two-way audio.</p>
+              <div class="feature-price">
+                <span>€49.99</span>
+                <button class="add-to-cart-btn" data-name="AI Security Camera" data-price="49.99" data-emoji="📷">Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mini-stack">
+            <div class="mini-card">
+              <div class="mini-icon">💡</div>
+              <div>
+                <h3>Smart Bulb RGB</h3>
+                <span>€24.99</span>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">🔌</div>
+              <div>
+                <h3>Smart Plug Monitor</h3>
+                <span>€14.99</span>
+              </div>
+            </div>
+            <div class="mini-card">
+              <div class="mini-icon">✨</div>
+              <div>
+                <h3>LED Strip Kit</h3>
+                <span>€29.99</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-strip-inner">
+        <div>Tracked shipping</div>
+        <div>Secure payments</div>
+        <div>Easy returns</div>
+        <div>Real support</div>
+        <div>Premium packaging feel</div>
+      </div>
+    </section>
+
+    <section class="collections section" id="collections">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Collections</span>
+          <h2>Shop by smart home category.</h2>
+          <p>Clear categories help shoppers find the right product faster and make the store feel more organized and trustworthy.</p>
+        </div>
+
+        <div class="collection-grid">
+          <a href="#featured" class="collection-card navigation-chip" data-filter="lighting">
+            <div class="collection-icon">💡</div>
+            <h3>Smart Lighting</h3>
+            <p>Bulbs, strips, and room ambience upgrades.</p>
+          </a>
+
+          <a href="#featured" class="collection-card navigation-chip" data-filter="security">
+            <div class="collection-icon">🔒</div>
+            <h3>Home Security</h3>
+            <p>Cameras, doorbells, and smart locks.</p>
+          </a>
+
+          <a href="#featured" class="collection-card navigation-chip" data-filter="automation">
+            <div class="collection-icon">⚙️</div>
+            <h3>Automation</h3>
+            <p>Plugs, thermostats, and energy tools.</p>
+          </a>
+
+          <a href="#featured" class="collection-card navigation-chip" data-filter="ai">
+            <div class="collection-icon">🧠</div>
+            <h3>AI Gadgets</h3>
+            <p>Smart devices built for convenience.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Featured products</span>
+          <h2>Best sellers chosen for strong demand and easy upsells.</h2>
+          <p>These are the products that give the store a premium feel while keeping the offer focused and conversion-friendly.</p>
+        </div>
+
+        <div class="filters">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="lighting">Lighting</button>
+          <button class="filter-chip" data-filter="security">Security</button>
+          <button class="filter-chip" data-filter="automation">Automation</button>
+          <button class="filter-chip" data-filter="ai">AI</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+          <article class="product-card" data-cat="lighting ai">
+            <div class="product-image">
+              <span class="badge hot">Best seller</span>
+              <div class="product-icon">💡</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>AI Smart Bulb RGB WiFi</h3>
+              <p>App control, voice control, dimming, and color scenes.</p>
+              <div class="product-footer">
+                <strong>€24.99</strong>
+                <button aria-label="Add AI Smart Bulb RGB WiFi to cart" class="add-to-cart-btn" data-name="AI Smart Bulb RGB WiFi" data-price="24.99" data-emoji="💡">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-cat="security ai">
+            <div class="product-image">
+              <span class="badge new">New</span>
+              <div class="product-icon">📷</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>AI Security Camera 1080p</h3>
+              <p>Night vision, motion alerts, live view, two-way audio.</p>
+              <div class="product-footer">
+                <strong>€49.99</strong>
+                <button aria-label="Add AI Security Camera 1080p to cart" class="add-to-cart-btn" data-name="AI Security Camera 1080p" data-price="49.99" data-emoji="📷">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-cat="automation">
+            <div class="product-image">
+              <span class="badge hot">Popular</span>
+              <div class="product-icon">🔌</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>Smart Plug Energy Monitor</h3>
+              <p>Control devices remotely and track power usage.</p>
+              <div class="product-footer">
+                <strong>€14.99</strong>
+                <button aria-label="Add Smart Plug Energy Monitor to cart" class="add-to-cart-btn" data-name="Smart Plug Energy Monitor" data-price="14.99" data-emoji="🔌">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-cat="security ai">
+            <div class="product-image">
+              <div class="product-icon">🔔</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>Smart Video Doorbell</h3>
+              <p>Motion alerts, delivery protection, and live monitoring.</p>
+              <div class="product-footer">
+                <strong>€69.99</strong>
+                <button aria-label="Add Smart Video Doorbell to cart" class="add-to-cart-btn" data-name="Smart Video Doorbell" data-price="69.99" data-emoji="🔔">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-cat="lighting">
+            <div class="product-image">
+              <div class="product-icon">✨</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>Smart LED Strip 5M</h3>
+              <p>Ambient lighting with app control and easy setup.</p>
+              <div class="product-footer">
+                <strong>€29.99</strong>
+                <button aria-label="Add Smart LED Strip 5M to cart" class="add-to-cart-btn" data-name="Smart LED Strip 5M" data-price="29.99" data-emoji="✨">+</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-cat="automation ai">
+            <div class="product-image">
+              <div class="product-icon">🌡️</div>
+            </div>
+            <div class="product-body">
+              <div class="product-rating">★★★★★</div>
+              <h3>Smart Thermostat AI</h3>
+              <p>Energy-saving automation with remote scheduling.</p>
+              <div class="product-footer">
+                <strong>€79.99</strong>
+                <button aria-label="Add Smart Thermostat AI to cart" class="add-to-cart-btn" data-name="Smart Thermostat AI" data-price="79.99" data-emoji="🌡️">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits section" id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Why choose us</span>
+          <h2>Built to feel premium, simple, and trustworthy.</h2>
+          <p>These benefits help remove hesitation and create the feeling of a real brand, not just a product list.</p>
+        </div>
+
+        <div class="benefit-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">🔐</div>
+            <h3>Secure checkout</h3>
+            <p>Clear payment reassurance and a smooth cart flow help keep shoppers moving.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">🚚</div>
+            <h3>Clear delivery timing</h3>
+            <p>Shipping expectations are visible early, which reduces confusion and cart abandonment.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">💬</div>
+            <h3>Fast support</h3>
+            <p>Support, FAQ, and policy sections make the store feel reliable and complete.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Reviews</span>
+          <h2>Customer feedback that builds confidence.</h2>
+          <p>Short, believable testimonials help your store feel active and trustworthy.</p>
+        </div>
+
+        <div class="review-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>The design feels premium and the products are exactly the kind of smart home items I’d expect to buy.</p>
+            <div class="review-author">Julia M.</div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>Really clean layout and easy to navigate. It feels like a proper brand, not a random dropshipping site.</p>
+            <div class="review-author">Lars K.</div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>The store makes it easy to understand the value of each product. That matters a lot for electronics.</p>
+            <div class="review-author">Emma N.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">FAQ</span>
+          <h2>Quick answers before checkout.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>How long does shipping take?</summary>
+            <p>Most orders are delivered in 7–15 days depending on location and supplier stock.</p>
+          </details>
+          <details>
+            <summary>Can customers return products?</summary>
+            <p>Yes, the store is set up to support a simple 30-day return policy.</p>
+          </details>
+          <details>
+            <summary>How do I manage products?</summary>
+            <p>The next file will include an admin-ready panel layout and product data structure.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section">
+      <div class="container newsletter-box">
+        <div>
+          <span class="section-kicker">Stay updated</span>
+          <h2>Build the rest of the store the right way.</h2>
+          <p>Next I’ll send the CSS and app logic, then I can add the admin panel and product data structure so this becomes fully usable.</p>
+        </div>
+
+        <div class="newsletter-form">
+          <input type="email" placeholder="Email address" aria-label="Email address" id="newsletter-input">
+          <button class="btn btn-dark" type="button" id="newsletter-submit-btn">Join list</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand footer-brand">SmartHub<span class="brand-dot"></span>AI</div>
+        <p>Premium smart home and AI gadgets for modern living.</p>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <a href="#featured">Products</a>
+        <a href="#collections">Collections</a>
+        <a href="#benefits">Why Us</a>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#">Shipping</a>
+      </div>
+
+      <div>
+        <h4>Policies</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Returns</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 SmartHub AI</span>
+      <div class="payments">
+        <span>VISA</span><span>MC</span><span>AMEX</span><span>PAYPAL</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <h3>Your cart</h3>
+      <button id="cart-close-btn">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-body">
+      <div class="empty-cart">
+        <div>🛒</div>
+        <p>Your cart is empty</p>
+      </div>
+    </div>
+    <!-- THE FIX: The missing closing div tag was added to this section to prevent the footer from swallowing the layout -->
+    <div class="drawer-foot" id="drawer-foot" style="display:none;">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-total">€0.00</strong>
+      </div>
+      <button class="btn btn-dark checkout-btn" type="button">Proceed to checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
